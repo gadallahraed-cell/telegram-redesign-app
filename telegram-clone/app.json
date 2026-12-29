@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Telegram Clone",
+    "slug": "telegram-clone",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.telegramclone.courseproject"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2AABEE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.telegramclone.courseproject",
+      "versionCode": 2
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
